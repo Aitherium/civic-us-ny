@@ -1,7 +1,8 @@
 {
+  "content_hash": "sha256:80d737ea06fcff9bdc100b9967745f325069639648f6b3b54f4c64fcddda7f2b",
   "generation": {
     "at": "2026-11-10",
-    "content_hash": "sha256:5197f6cd44ec7bf78d799985fd0a4d025528b365d67d6668df22d704eb4a8b10",
+    "content_hash": "sha256:aabf3332b02918e636cda3cec6f5cb6519103e2d7add6b728050a8ab1947f788",
     "generator": "civic_repo_gen/0.1.0",
     "source_snapshot": {
       "law": "47a4f1a36ff92d20cd4f573143b89cf54ad58f44",
@@ -9,7 +10,7 @@
       "units": ""
     }
   },
-  "http_status": 0,
+  "http_status": 200,
   "id": "source:fe45c1b60646d1bb",
   "jurisdiction": "",
   "kind": "source",
@@ -31,9 +32,9 @@
       }
     ],
     "validated": {
-      "at": "2026-11-10",
-      "by": "civic_repo_gen/0.1.0",
-      "method": "generated-official"
+      "at": "2026-12-25",
+      "by": "civic-verify-bot",
+      "method": "source-fetched"
     },
     "vouches": []
   },
